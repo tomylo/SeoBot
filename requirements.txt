@@ -1,0 +1,8 @@
+# File: requirements.txt
+fastapi
+uvicorn[standard]
+openai
+google-generativeai
+nltk
+textstat
+feedparser
